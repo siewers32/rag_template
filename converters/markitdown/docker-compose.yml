@@ -1,0 +1,8 @@
+services:
+  markitdown:
+    build: .
+    security_opt:
+      - seccomp:unconfined # Kan helpen bij hardware-detectie
+    tty: true
+    volumes:
+      - ./:/home/appuser/app
