@@ -6,6 +6,7 @@ __pycache__/
 thumbs.db
 config.toml
 **/*.toml
+!config-sample.toml
 !pyproject.toml
 # C extensions
 *.so

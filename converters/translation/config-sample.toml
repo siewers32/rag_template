@@ -1,0 +1,5 @@
+[huggingface]
+token = "your token goes here"
+
+[models]
+translation_model = "stelterlab/EuroLLM-9B-Instruct-MLX-4bit"
